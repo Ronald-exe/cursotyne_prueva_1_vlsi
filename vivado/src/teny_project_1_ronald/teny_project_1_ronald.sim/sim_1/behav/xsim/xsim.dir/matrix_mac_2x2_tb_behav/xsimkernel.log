@@ -1,0 +1,7 @@
+Running: xsim.dir/matrix_mac_2x2_tb_behav/xsimk.exe -simmode gui -wdb matrix_mac_2x2_tb_behav.wdb -simrunnum 0 -socket 53469
+Design successfully loaded
+Design Loading Memory Usage: 7868 KB (Peak: 7868 KB)
+Design Loading CPU Usage: 61 ms
+Simulation completed
+Simulation Memory Usage: 8832 KB (Peak: 8832 KB)
+Simulation CPU Usage: 61 ms

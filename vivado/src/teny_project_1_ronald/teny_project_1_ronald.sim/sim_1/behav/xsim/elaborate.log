@@ -1,0 +1,14 @@
+Vivado Simulator 2019.1
+Copyright 1986-1999, 2001-2019 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2019.1/bin/unwrapped/win64.o/xelab.exe -wto b0cd71c8f9234c10b6d9c537542d1156 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot matrix_mac_2x2_tb_behav xil_defaultlib.matrix_mac_2x2_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/esteb/Documents/oncabo_semestre/VLSI/cursotyne_prueva_1_vlsi/src/matrix_mac_2x2.sv" Line 1. Module matrix_mac_2x2 doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.matrix_mac_2x2
+Compiling module xil_defaultlib.matrix_mac_2x2_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot matrix_mac_2x2_tb_behav

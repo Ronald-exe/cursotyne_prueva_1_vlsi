@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Webtalk v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Wed Apr 29 13:57:17 2026
+# Process ID: 3520
+# Current directory: C:/Users/esteb/Documents/oncabo_semestre/VLSI/cursotyne_prueva_1_vlsi/vivado/src/teny_project_1_ronald/teny_project_1_ronald.sim/sim_1/behav/xsim
+# Command line: wbtcv.exe -mode batch -source C:/Users/esteb/Documents/oncabo_semestre/VLSI/cursotyne_prueva_1_vlsi/vivado/src/teny_project_1_ronald/teny_project_1_ronald.sim/sim_1/behav/xsim/xsim.dir/matrix_mac_2x2_tb_behav/webtalk/xsim_webtalk.tcl -notrace
+# Log file: C:/Users/esteb/Documents/oncabo_semestre/VLSI/cursotyne_prueva_1_vlsi/vivado/src/teny_project_1_ronald/teny_project_1_ronald.sim/sim_1/behav/xsim/webtalk.log
+# Journal file: C:/Users/esteb/Documents/oncabo_semestre/VLSI/cursotyne_prueva_1_vlsi/vivado/src/teny_project_1_ronald/teny_project_1_ronald.sim/sim_1/behav/xsim\webtalk.jou
+#-----------------------------------------------------------
+source C:/Users/esteb/Documents/oncabo_semestre/VLSI/cursotyne_prueva_1_vlsi/vivado/src/teny_project_1_ronald/teny_project_1_ronald.sim/sim_1/behav/xsim/xsim.dir/matrix_mac_2x2_tb_behav/webtalk/xsim_webtalk.tcl -notrace

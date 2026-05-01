@@ -1,0 +1,23 @@
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+
+=== Test 1: Basic matrix multiply ===
+Result matrix:
+[ 7  2]  (expected: [7 2])
+[ 3  6]  (expected: [3 6])
+? Test 1 PASSED
+
+=== Test 2: MAC mode - accumulate ===
+Accumulated result:
+[ 9  2]  (expected: [9 2])
+[ 3  8]  (expected: [3 8])
+? Test 2 PASSED
+
+=== Test 3: Clear accumulator ===
+After clear:
+[ 0  0]  (expected: [0 0])
+[ 0  0]  (expected: [0 0])
+? Test 3 PASSED
+
+=== All tests complete! ===
+$finish called at time : 280 ns : File "C:/Users/esteb/Documents/oncabo_semestre/VLSI/cursotyne_prueva_1_vlsi/src/matrix_mac_2x2_tb.sv" Line 103
